@@ -2,7 +2,6 @@ package games.polarbearbytes.mobxp;
 
 import games.polarbearbytes.mobxp.commands.MobXPCommands;
 import games.polarbearbytes.mobxp.networking.MobXPServerNetworking;
-import me.lucko.fabric.api.permissions.v0.Permissions;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
 import net.minecraft.server.MinecraftServer;
